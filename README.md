@@ -213,7 +213,7 @@ PoseSense
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/PoseSense.git
+git clone https://github.com/sreelakshmi3006/PoseSense.git
 cd PoseSense
 ```
 
